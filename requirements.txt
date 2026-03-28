@@ -1,0 +1,2 @@
+# No third-party packages are required.
+# This project runs with the Python standard library only.
